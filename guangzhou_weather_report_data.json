@@ -3,7 +3,7 @@
     "title": "广州天气数据报告",
     "period": "2016-01-01 至 2025-12-31",
     "location": "广州（约 23.13°N, 113.26°E）",
-    "generated": "2026-12-22 08:40"
+    "generated": "2026-12-23 08:35"
   },
   "year_2025": {
     "days": 365,
@@ -4458,112 +4458,112 @@
     "note": "以上基于 2016-2025 年月度统计与简单趋势，仅供参考，不替代气象部门预报。"
   },
   "today_weather": {
-    "date": "2026-12-22",
-    "temp_min": 8.5,
-    "temp_max": 15.1,
-    "advice": "注意根据体感增减衣物。"
+    "date": "2026-12-23",
+    "temp_min": 10.7,
+    "temp_max": 21.1,
+    "advice": "早晚偏凉，建议穿长袖或薄外套。"
   },
   "yesterday_weather": {
-    "date": "2026-12-21",
-    "temp_min": 3.8,
-    "temp_max": 11.8
+    "date": "2026-12-22",
+    "temp_min": 8.5,
+    "temp_max": 14.0
   },
   "forecast_15d": [
     {
-      "date": "2026-12-22",
-      "temp_max": 15.1,
-      "temp_min": 8.5,
-      "temp_mean": 11.8
-    },
-    {
       "date": "2026-12-23",
-      "temp_max": 21.4,
-      "temp_min": 12.1,
-      "temp_mean": 16.2
+      "temp_max": 21.1,
+      "temp_min": 10.7,
+      "temp_mean": 15.3
     },
     {
       "date": "2026-12-24",
-      "temp_max": 21.7,
-      "temp_min": 14.6,
-      "temp_mean": 17.4
+      "temp_max": 18.5,
+      "temp_min": 14.1,
+      "temp_mean": 16.1
     },
     {
       "date": "2026-12-25",
-      "temp_max": 16.0,
-      "temp_min": 11.1,
-      "temp_mean": 14.2
+      "temp_max": 16.5,
+      "temp_min": 11.0,
+      "temp_mean": 14.1
     },
     {
       "date": "2026-12-26",
-      "temp_max": 14.2,
-      "temp_min": 6.6,
-      "temp_mean": 11.1
+      "temp_max": 14.0,
+      "temp_min": 7.2,
+      "temp_mean": 10.6
     },
     {
       "date": "2026-12-27",
-      "temp_max": 14.9,
-      "temp_min": 5.1,
-      "temp_mean": 9.6
+      "temp_max": 14.0,
+      "temp_min": 4.6,
+      "temp_mean": 8.8
     },
     {
       "date": "2026-12-28",
-      "temp_max": 18.1,
-      "temp_min": 6.1,
-      "temp_mean": 11.6
+      "temp_max": 16.9,
+      "temp_min": 4.1,
+      "temp_mean": 10.8
     },
     {
       "date": "2026-12-29",
-      "temp_max": 15.9,
-      "temp_min": 11.2,
-      "temp_mean": 13.7
+      "temp_max": 17.2,
+      "temp_min": 12.0,
+      "temp_mean": 14.5
     },
     {
       "date": "2026-12-30",
-      "temp_max": 21.7,
-      "temp_min": 13.5,
-      "temp_mean": 16.8
+      "temp_max": 24.2,
+      "temp_min": 14.8,
+      "temp_mean": 18.4
     },
     {
       "date": "2026-12-31",
-      "temp_max": 21.2,
-      "temp_min": 12.6,
-      "temp_mean": 15.7
+      "temp_max": 19.5,
+      "temp_min": 12.5,
+      "temp_mean": 16.1
     },
     {
       "date": "2027-01-01",
-      "temp_max": 20.0,
-      "temp_min": 10.7,
-      "temp_mean": 14.5
+      "temp_max": 18.1,
+      "temp_min": 10.6,
+      "temp_mean": 13.7
     },
     {
       "date": "2027-01-02",
-      "temp_max": 20.7,
-      "temp_min": 10.0,
-      "temp_mean": 14.5
+      "temp_max": 17.1,
+      "temp_min": 8.3,
+      "temp_mean": 12.3
     },
     {
       "date": "2027-01-03",
-      "temp_max": 21.0,
-      "temp_min": 9.7,
-      "temp_mean": 14.9
+      "temp_max": 17.3,
+      "temp_min": 6.6,
+      "temp_mean": 11.3
     },
     {
       "date": "2027-01-04",
-      "temp_max": 23.3,
-      "temp_min": 15.4,
-      "temp_mean": 18.6
+      "temp_max": 19.8,
+      "temp_min": 7.3,
+      "temp_mean": 13.1
     },
     {
       "date": "2027-01-05",
-      "temp_max": 19.3,
-      "temp_min": 9.0,
-      "temp_mean": 12.8
+      "temp_max": 18.8,
+      "temp_min": 11.9,
+      "temp_mean": 14.5
     },
     {
       "date": "2027-01-06",
-      "temp_max": 10.9,
-      "temp_min": 8.5,
-      "temp_mean": 9.3
+      "temp_max": 19.3,
+      "temp_min": 11.7,
+      "temp_mean": 14.9
+    },
+    {
+      "date": "2027-01-07",
+      "temp_max": 22.0,
+      "temp_min": 9.6,
+      "temp_mean": 17.4
     }
   ]
 }
